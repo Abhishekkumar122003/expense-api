@@ -1,0 +1,13 @@
+# Compiled binaries
+/bin/
+/api
+/expense-api
+*.exe
+
+# Test and coverage files
+*.test
+*.out
+
+# Local environment and OS files
+.env
+.DS_Store
