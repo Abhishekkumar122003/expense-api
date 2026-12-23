@@ -1,6 +1,6 @@
 # expense-api
 
-A production-style REST API built in Go using only the standard library, designed step-by-step for learning backend development.
+A production-style REST API built in Go using only the standard library, designed step-by-step for learning Golang in backend development.
 
 ## Tech Stack
 
